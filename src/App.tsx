@@ -5,7 +5,13 @@ import { Console } from './components/Console';
 import { Editor } from './components/Editor';
 import { LAYOUT_MODES, type LayoutMode, THEME_MODES, type ThemeMode, Toolbar } from './components/Toolbar';
 import { meaoiuFormatting } from './services/editor/lsp';
-import world, { appendStyledText, type LogType, type PromptState, type SleepState, terminateExecution } from './services/execution/executor';
+import world, {
+	appendStyledText,
+	type LogType,
+	type PromptState,
+	type SleepState,
+	terminateExecution,
+} from './services/execution/executor';
 
 export function App() {
 	const viewRef = useRef<EditorView>(null);

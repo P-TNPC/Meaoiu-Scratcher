@@ -26,7 +26,7 @@ import exampleMiu from '../example.miu?raw';
 interface EditorProps {
 	tabSize: number;
 	showInlayHints: boolean;
-	viewRef: RefObject<EditorView>;
+	viewRef: RefObject<EditorView | null>;
 	style: CSSProperties;
 }
 

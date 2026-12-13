@@ -11,9 +11,9 @@ interface ConsoleProps {
 	setInputValue: (val: string) => void;
 	handleInputKeyDown: (e: KeyboardEvent) => void;
 	handleClearConsole: () => void;
-	inputRef: RefObject<HTMLInputElement>;
-	logsContainerRef: RefObject<HTMLDivElement>;
-	terminalEndRef: RefObject<HTMLDivElement>;
+	inputRef: RefObject<HTMLInputElement | null>;
+	logsContainerRef: RefObject<HTMLDivElement | null>;
+	terminalEndRef: RefObject<HTMLDivElement | null>;
 }
 
 export function Console({
